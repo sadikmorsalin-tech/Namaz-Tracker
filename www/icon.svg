@@ -1,24 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2BD6C4"/>
-      <stop offset="1" stop-color="#139C8E"/>
+      <stop offset="0" stop-color="#00586E"/>
+      <stop offset="1" stop-color="#00475D"/>
     </linearGradient>
   </defs>
   <rect width="512" height="512" fill="url(#bg)"/>
-  <!-- fringe top and bottom -->
-  <g stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity=".95">
-    <path d="M172 104v-14M190 104v-14M208 104v-14M226 104v-14M244 104v-14M262 104v-14M280 104v-14M298 104v-14M316 104v-14M334 104v-14"/>
-    <path d="M172 404v14M190 404v14M208 404v14M226 404v14M244 404v14M262 404v14M280 404v14M298 404v14M316 404v14M334 404v14"/>
-  </g>
-  <!-- mat -->
-  <rect x="156" y="104" width="200" height="300" rx="14" fill="#FFFFFF"/>
-  <rect x="170" y="118" width="172" height="272" rx="8" fill="none" stroke="#139C8E" stroke-width="5"/>
-  <rect x="180" y="128" width="152" height="252" rx="5" fill="none" stroke="#139C8E" stroke-width="2.5" opacity=".55"/>
-  <!-- crescent -->
-  <circle cx="256" cy="168" r="20" fill="#139C8E"/>
-  <circle cx="264" cy="163" r="17" fill="#FFFFFF"/>
+  <!-- prayer mat: arched-top rug -->
+  <path d="M140 456 L140 210 A116 116 0 0 1 372 210 L372 456 Z" fill="#FDF6E3"/>
+  <!-- rug border -->
+  <path d="M154 442 L154 212 A102 102 0 0 1 358 212 L358 442" fill="none" stroke="#0E7C86" stroke-width="6"/>
   <!-- mihrab arch -->
-  <path d="M204 356 V280 a52 52 0 0 1 104 0 V356 Z" fill="#E3F8F5" stroke="#139C8E" stroke-width="11" stroke-linejoin="round"/>
-  <path d="M224 356 V284 a32 32 0 0 1 64 0 V356" fill="none" stroke="#139C8E" stroke-width="4" opacity=".6"/>
+  <path d="M196 392 L196 282 A60 60 0 0 1 316 282 L316 392" fill="none" stroke="#0E7C86" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M214 392 L214 288 A42 42 0 0 1 298 288 L298 392" fill="none" stroke="#0E7C86" stroke-width="4" opacity=".55"/>
+  <!-- zigzag strip -->
+  <path d="M196 408 L210 420 L224 408 L238 420 L252 408 L266 420 L280 408 L294 420 L308 408" fill="none" stroke="#0E7C86" stroke-width="4" stroke-linejoin="round"/>
+  <!-- fringe at bottom -->
+  <g stroke="#FDF6E3" stroke-width="5" stroke-linecap="round">
+    <path d="M232 456 v14M244 456 v14M256 456 v14M268 456 v14M280 456 v14"/>
+  </g>
 </svg>
