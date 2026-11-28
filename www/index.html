@@ -657,7 +657,7 @@ document.addEventListener('click',e=>{
     try{navigator.clipboard.writeText(ta.value).then(()=>{backupMsg='কপি হয়েছে ✓';render()},()=>{backupMsg='লেখাটা সিলেক্ট হয়েছে, নিজে কপি করো';render()});ok=true}catch(x){}
     if(!ok){backupMsg='লেখাটা সিলেক্ট হয়েছে, নিজে কপি করো';render()}
   }else if(d.bk==='restore'){
-    if(!restoreArmed){restoreArmed=true;backupMsg='সতর্কতা: এতে বর্তমান ডাটা বদলে যাবে';render();return}
+    if(!restoreArmed){restoreArmed=true;const b=document.querySelector('[data-bk="restore"]');if(b)b.textContent='নিশ্চিত? আবার চাপো';const m=document.querySelector('.backup .msg');if(m)m.textContent='সতর্কতা: এতে বর্তমান ডাটা বদলে যাবে';return}
     try{
       const o=JSON.parse(document.getElementById('bk').value);
       if(!o||typeof o.records!=='object')throw 0;
